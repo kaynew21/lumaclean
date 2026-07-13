@@ -1,0 +1,6 @@
+{
+  "name": "Luma Clean",
+  "description": "A premium, editorial-style website for Luma Clean, a modern cleaning service focusing on clarity and calm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
